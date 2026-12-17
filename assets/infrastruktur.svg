@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="Abstrakte Darstellung einer IT-Infrastruktur">
+  <defs>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e1e9dc"/><stop offset=".48" stop-color="#a8b5a8"/><stop offset="1" stop-color="#6c7d72"/></linearGradient>
+    <linearGradient id="dark" x2="1" y2="1"><stop stop-color="#58665f"/><stop offset="1" stop-color="#29383b"/></linearGradient>
+    <linearGradient id="top" x2="1" y2="1"><stop stop-color="#f3f7f1"/><stop offset="1" stop-color="#bac9b8"/></linearGradient>
+  </defs>
+  <ellipse cx="410" cy="640" rx="220" ry="45" fill="#7d927e" opacity=".12"/>
+  <path d="M219 194 383 113 574 185 405 271Z" fill="url(#top)" stroke="#9eae9d"/>
+  <path d="M219 194 405 271 405 616 219 531Z" fill="url(#dark)" stroke="#718173"/>
+  <path d="M405 271 574 185 574 522 405 616Z" fill="url(#metal)" stroke="#829483"/>
+  <path d="M229 210 395 279 395 600 229 525Z" fill="#32413f"/>
+  <g fill="#52645e" stroke="#85988c" stroke-width="2">
+    <path d="m239 236 145 60v36l-145-62z"/><path d="m239 294 145 62v36l-145-63z"/><path d="m239 352 145 64v36l-145-65z"/><path d="m239 410 145 65v36l-145-66z"/><path d="m239 468 145 66v36l-145-67z"/>
+  </g>
+  <g stroke="#becdbd" stroke-width="3" opacity=".7"><path d="m252 249 63 26m-63-21 63 27m-63-22 63 27"/><path d="m252 307 63 27m-63-22 63 27m-63-22 63 27"/><path d="m252 365 63 28m-63-23 63 28m-63-23 63 28"/><path d="m252 423 63 28m-63-23 63 28m-63-23 63 28"/><path d="m252 481 63 29m-63-24 63 29m-63-24 63 29"/></g>
+  <g fill="#a2ce82"><circle cx="359" cy="291" r="3"/><circle cx="359" cy="351" r="3"/><circle cx="359" cy="411" r="3"/><circle cx="359" cy="470" r="3"/><circle cx="359" cy="529" r="3"/></g>
+  <g fill="none" stroke="#9db594" opacity=".55"><path d="M116 371 80 385v74l54 23"/><path d="m566 312 77-37v-68l37-18"/><path d="m575 405 79-38v59l34-16"/><circle cx="80" cy="385" r="4"/><circle cx="643" cy="275" r="4"/><circle cx="654" cy="367" r="4"/></g>
+</svg>
