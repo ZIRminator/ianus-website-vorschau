@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# Entwurfsstand. Vor Veröffentlichung freigeben und die Domain prüfen.
